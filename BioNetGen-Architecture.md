@@ -15,7 +15,7 @@ run\_network, written in C and C++, is a reaction network simulation that suppor
   * bng2/Validate - validation scripts and models
   * bng2/Network3 - source code for run\_network
   * matlab  - tools for integrating BioNetGen with MATLAB
-  * parsers - source code for the new BioNetGen lanaguage parser
+  * parsers - source code for the new BioNetGen language parser
 
 
 # BNG2 Perl Modules
