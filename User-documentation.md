@@ -1,6 +1,3 @@
-#summary An overview of BNG user documentation.
-#labels Featured
-
 = Primary User Documentation =
 
 This page provides links to primary user documentation for the BioNetGen language and software.
