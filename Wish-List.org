@@ -1,0 +1,4 @@
+1. Web server to run BioNetGen and plot results in interactive window.
+ * A bonus would be to be able to save and manage models and simulation results and connect with database of rule-based models.
+1. Automatically run and plot a set of stochastic trajectories with different seeds.
+1. Database of rule-based models on a webserver.
